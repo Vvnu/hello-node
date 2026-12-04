@@ -1,1 +1,1 @@
-{ "healthcheckPath": "/" }
+{ "healthcheckPath": "/", "build": "npm run build && sleep 40" }
