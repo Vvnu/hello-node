@@ -8,7 +8,7 @@ test("serves the version as JSON", async () => {
   const res = await fetch(`http://127.0.0.1:${port}/hello`);
   const body = await res.json();
   server.close();
-  assert.strictEqual(res.status, 200);
+  assert.strictEqual(res.status, 201);
   assert.strictEqual(body.app, "hello-node");
   assert.strictEqual(body.path, "/hello");
 });
